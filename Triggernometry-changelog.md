@@ -1,0 +1,395 @@
+[[Triggernometry]] version history and downloads are not available for versions prior to 1.0.3.2.
+
+
+# 1.0.9.6
+
+Not released yet.
+
+* Fixed crashes and resource leaks which occurred in hardware acceleration mode
+* Fixed an error which caused manually added repositories to emit an error when saving configuration
+* Fixed an issue where the following properties didn't properly apply when updating an existing text aura in hardware acceleration:
+    * Alignment, text color, outline usage, outline color, font name, font size, font style, background color
+* Fixed an issue where text underline and strikeout didn't work in hardware acceleration
+* Repositories now support UTF-8, allowing Japanese characters and such to go through properly
+* Added special variable _fps to retrieve FPS information when hardware acceleration is turned on
+
+# 1.0.9.5
+
+No public release, this was a test version. 
+
+* Fixed an issue with the drawing area being shifted too much in multimonitor setups
+* Added special variables _screenminx, _screenminy, _screenmaxx, _screenmaxy to retrieve maximum bounds of whole screen space
+
+# 1.0.9.4
+
+No public release, this was a test version. 
+
+* Text output is now hardware accelerated as well
+    * With this, there should now be full parity in features between old rendering and hardware accelerated rendering
+* Fixed an issue with ${evar:...} and ${elvar:...} not working properly
+
+# 1.0.9.3
+
+No public release, this was a test version. 
+
+* Added some hacks to try to fix weird and malformed GIF animations on the fly
+* Fixed an issue where updating aura image after activation kept reloading the old image instead of the new one
+* Fixed an issue where a missing image file caused a crash 
+* Fixed hang when GIF animations defined a zero delay 
+* Fixed an update problem where firing the aura a second time still ran in the context of the previous fire, putting sincems etc out of order
+* Fixed texture memory leak when animated auras get destroyed
+
+# 1.0.9.2
+
+No public release, this was a test version. 
+
+* Added hardware accelerated aura renderer, allowing linear filtering with proper alpha, text output with alpha, image alpha channels
+    * Currently limited to images only in the build, text rendering will follow
+* Main ACT window and Triggernometry user interface are no longer blocked when the log window is open
+* Repositories now have an option to control the audio override setting
+* Added a configuration option that makes "test with live values" the default action when hitting "Test action"
+* Clicking on "Errors have been encountered" now brings up the log window with a default search of all error events
+* Fixed a bug where using the visual guide with a path that contained a variable didn't work
+
+# 1.0.9.1
+
+Released 19th July 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.9.1/Triggernometry_1_0_9_1.zip
+
+* Network log lines now have event ID and sequence number prepended to them
+* Notation ${evar:name} and ${elvar:name} to check if scalar and list variables exist at all
+* Fixed an issue with folder id collisions and reassignment
+* Fixed a cosmetic issue where some folders were colored red even though they were enabled
+* On copy paste, folder references on child triggers are now updated to refer to the newly pasted folders (if any) instead of the original folders
+
+# 1.0.9.0
+
+Released 18th July 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.9.0/Triggernometry_1_0_9_0.zip
+
+* Remote trigger repository feature added
+* Master repository list added
+* New window message send action added
+* Folders can now be selected to be fired on startup (= fires all triggers inside the selected folder on startup)
+* Images to display in image auras can now be URLs to remote images
+    * It was already possible to specify sound effects as remote links
+* Added show and hide source options to OBS remote control operation
+* Added string manipulation function format(type, format string)
+* Added special variable _jsonresponse for parsing and retrieve values from JSON requests
+* Added special variables _screenwidth and _screenheight to retrieve the width and height of the primary monitor
+* Added special variables _lastencounter and _activeencounter to get DPS information from ACT (in default miniparse format)
+* Added special variable _ffxivpartyorder to retrieve debug information regarding party order configuration
+* Added special variables _textaura and _imageaura to allow access to aura properties
+    * Available text aura properties: x, y, w, h, opacity, text
+    * Available image aura properties: x, y, w, h, opacity
+* Rebuilt log window with a better view and search options
+* Rounding was erroneously applied to _since, leading to an error of max 500 ms, it's floored now instead for better accuracy
+
+# 1.0.8.6
+
+No public release, this was a test version.
+
+* Master repository list added
+* Fixes to repository update process
+* Folders can now be selected to be fired on startup (= fires all triggers inside the selected folder on startup)
+* Added special variables _screenwidth and _screenheight to retrieve the width and height of the primary monitor
+
+# 1.0.8.5
+
+No public release, this was a test version. 
+
+* Images to display in image auras can now be URLs to remote images
+
+# 1.0.8.4
+
+No public release, this was a test version. 
+
+* Added special variables _textaura and _imageaura to allow access to aura properties
+    * Available text aura properties: x, y, w, h, opacity, text
+    * Available image aura properties: x, y, w, h, opacity
+* Rebuilt log window with a better view and search options
+
+# 1.0.8.3
+
+No public release, this was a test version.
+
+* Fixes and adjustments to remote trigger repository
+* Added show and hide source options to OBS remote control operation
+* Added special variables _lastencounter and _activeencounter to get DPS information from ACT (in default miniparse format)
+
+# 1.0.8.2
+
+No public release, this was a test version.
+
+* Remote trigger repository feature added
+* Added string manipulation function format(type, format string)
+
+# 1.0.8.1
+
+Released 9th July 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.8.1/Triggernometry_1_0_8_1.zip
+
+* String manipulation functions are now available through ${func:function name(possible arguments):value}
+    * Toupper, tolower, length, padleft, padright, substring, indexof, trim, trimleft, trimright, hex2dec
+* Less scientific notation in numeric conversions, so large and small values are preserved better
+* Aura updates now respect trigger's logging setting, resulting in greatly reduced spam and logging load
+* Keypress action includes option to send a window message to an arbitrary window
+* Fixed a crash that occurred when aura update expressions resolve to invalid values
+* Fixed a rare crash on exit under heavy event load
+
+# 1.0.8.0
+
+Released 4th July 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.8.0/Triggernometry_1_0_8_0.zip
+
+* Alternative trigger event sources supported, added FFXIV network events as the second source (aside from ACT log lines)
+    * This setting is temporarily located on the Scheduling tab of the trigger
+* Added an option to Configuration window to enable logging of ACT log lines (on by default)
+* Added an option to Configuration window to enable logging of FFXIV network events (off by default)
+
+# 1.0.7.6
+
+Released 1st July 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.7.6/Triggernometry_1_0_7_6.zip
+
+* Currenttp and maxtp have been removed from FFXIV functions due to game changes
+* Added Gunbreaker and Dancer jobs to relevant FFXIV functions
+    * It's recommended to adjust FFXIV party order (or restore default) in Configuration, as the new jobs will otherwise be last on the list
+
+# 1.0.7.5
+
+Released 26th June 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.7.5/Triggernometry_1_0_7_5.zip
+
+* Added _timestampms, _systemtime, and _systemtimems
+* Fixed an issue with aura TTL expressions
+
+# 1.0.7.4
+
+Released 25th June 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.7.4/Triggernometry_1_0_7_4.zip
+
+* Triggernometry is now split into two releases: one for vanilla ACT, and one for the Chinese custom version of ACT.
+    * Both will be included in the release ZIPs from now on.
+* Currentworldid available on _ffxiventity and _ffxivparty
+* More accurate timer and delta time catch up for aura updates
+* Fixed an issue with aura animations not playing
+* Fixed a problem where numeric expression evaluation didn't always work as expected inside conditions
+
+# 1.0.7.3
+
+No public release, this was a test version.
+
+* A slightly smarter detection for the FFXIV ACT plugin, no longer bound to the plugin's filename
+* Better logging when something goes wrong in the FFXIV interface
+* Handles alliance parties better
+* All log messages were mistranslated as "Info" level messages
+* Build is now split into two plugins, one for English users, and one for Chinese ACT users
+
+# 1.0.7.2
+
+Released 29 May 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.7.2/Triggernometry_1_0_7_2.zip
+
+* Supports upcoming breaking changes for Ravahn's FFXIV ACT plugin (required for 5.0)
+* Changed internal referencing so that Triggernometry should be usable on custom versions of ACT (for ex. Chinese)
+    * These two changes have some impact, so do let me know asap if something has broken!
+* Heading, targetid, and distance available on _ffxiventity and _ffxivparty
+* Added numeric functions arctan2(a, b) and distance(x1, y1, x2, y2)
+* Added numeric functions sec(x), cosec(x), and cotan(x)
+* Added numeric functions radtodeg(x) and degtorad(x)
+* Arcanist didn't behave properly when providing a custom FFXIV party order
+* Adding FFXIV job filtering to folder no longer causes an exception
+
+# 1.0.7.1
+
+Released 14 May 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.7.1/Triggernometry_1_0_7_1.zip
+
+* Warning message if ACT is not running as Administrator
+* Added casttargetid to _ffxivparty and _ffxiventity
+* Fixed an issue where nesting _ffxivparty and _ffxiventity didn't always work properly
+* Fixed an exception that occurred when trying to proceed without entering anything in Test Input
+* Fixed a problem with default translation for enable folder action, which caused an exception
+
+# 1.0.7.0
+
+Released 11 May 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.7.0/Triggernometry_1_0_7_0.zip
+
+* 你好! 今日は! Thorough translation capabilities allowing internal logging, user interface, etc to be translated to other languages
+    * For more information regarding translations, please check: https://github.com/paissaheavyindustries/Triggernometry/tree/master/Translations
+* Fixed error preventing creation of condition on new trigger before creating the trigger itself
+* Fixed error preventing creation of condition on new action before creating the action itself
+* Fixed a crash that occurred when FFXIV job filtering was enabled but on a folder FFXIV job information was not available
+
+# 1.0.6.0
+
+Released 8 May 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.6.0/Triggernometry_1_0_6_0.zip
+
+* New boolean logic editor allowing conditions of arbitrary complexity for triggers and actions
+* Update notifications
+* Windows now remember their sizes during a session
+* Paste context menu item was erroneously disabled on the main view when using OS clipboard
+
+# 1.0.5.7
+
+Released 3 May 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.5.7/Triggernometry_1_0_5_7.zip
+
+* Import can now import URI links directly (Load from file -> Load from file or URI)
+* Crafting and gathering resource available as properties for FFXIV entities: currentcp, currentgp, maxcp, maxgp
+* World ID and name available as properties for FFXIV entities: worldid, worldname
+* Fixed a config saving issue that appeared on completely fresh installations
+
+# 1.0.5.6
+
+Released 1 May 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.5.6/Triggernometry_1_0_5_6.zip
+
+* Preparation work for future ACT plugin interface changes
+* Generic JSON operation implemented
+* _response special variable for getting responses from remote endpoint operations
+* Suppressed saving of new condition configuration until new condition editor is available
+* Triggernometry now keeps the previous configuration from last run saved as "Triggernometry.config.xml.previous", so you can revert if you notice you have accidentally saved over a good config
+* By default, triggers created from importing ACT trigger snippets are now set as enabled instead of disabled
+
+# 1.0.5.5
+
+Released 15 February 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.5.5/Triggernometry_1_0_5_5.zip
+
+* Considerable performance improvements
+* Configuration and export size reductions
+* Saving configuration manually is now possible
+* _ffxivtime giving you the current Eorzean time in minutes (0 = midnight, 720 = noon)
+* Or-function had an issue where the result was not always accurate
+* _opacity special variable (in aura context) has been fixed
+* Welcome screen for new users has been added
+* Improved detection for things that have broken the configuration, so invalid configurations don't end up getting saved 
+* Control characters in regular expressions no longer cause issues on startup if they were saved into configuration 
+* Fixed a problem loading trigger operation skip flags on startup
+* FFXIV party sorting fixed
+* Blue mage added
+
+# 1.0.5.4
+
+Released 19 August 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.5.4/Triggernometry_1_0_5_4.zip
+
+* Sound playback action now has an option to override ACT hook setting and use Triggernometry's own output
+* TTS action now has an option to override ACT hook setting and use Triggernometry's own output
+* Hex2dec function did not parse properly in all situations
+
+# 1.0.5.3
+
+Released 30 July 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.5.3/Triggernometry_1_0_5_3.zip
+
+* Log message action can now send a message for log line processing instead of just logging it
+* Benchmark erroneously measured triggers even though their parent's parent folders were disabled
+* Improved aura cleanup when TTL expires
+* Trigger firing action didn't correctly evaluate the given text expressions
+
+# 1.0.5.2
+
+Released 14 July 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.5.2/Triggernometry_1_0_5_2.zip
+
+* OBS remote control operation added (requires obs-websocket plugin to be installed for OBS) 
+* New property "id" exposing actor ID in hexadecimal for both _ffxivplayer and _ffxiventity
+* New property "order" for _ffxivplayer, giving you the index number of the party member in the array
+* _ffxivplayer and _ffxiventity addressable by hexadecimal ID (for ex. ${_ffxiventity[1234ABCD].name})
+* Fixed bug with splitting scalar variable into string variable
+
+# 1.0.5.1
+
+Released 3 July 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.5.1/Triggernometry_1_0_5_1.zip
+
+* in some circumstances, several actions failed to execute:
+    * unset all scalar variables
+    * unset all list variables
+    * remove all image auras
+    * remove all text auras
+* a visible warning on the UI in case errors occur
+
+# 1.0.5.0
+
+Released 29 June 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.5.0/Triggernometry_1_0_5_0.zip
+
+* List variables and operations have been added
+* Extra conditions have been added to support easy list lookup
+* Configurable party order for FFXIV party related functionality (_ffxivparty and list sorting) 
+* Some cleanup cutting configuration file and export sizes by roughly 50 X
+* Multiline test input box making it possible to send a lot of lines in quick succession 
+* Configuration option for using OS clipboard instead of Triggernometry's own clipboard 
+* Triggers can now include a description for documentation and usage
+
+# 1.0.4.4
+
+Released 22 June 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.4.4/Triggernometry_1_0_4_4.zip
+
+* More control over trigger action scheduling
+* More finegrained logging where you can turn debugging on for specific triggers or actions
+* Special variable _incombat for determining if you are in combat or not
+* Special variable _duration exposing the duration of the current encounter in seconds
+* _ffxivparty can now be accessed by name as well as index number (for ex. ${_ffxivparty[My Name].currenthp})
+* _ffxivparty and _ffxiventity now include inparty property which can be used to check if the player exists and/or is in party
+* Log view features an added clear log button
+* When you update the plugin to a newer version, Triggernometry will auto-backup old configurations for each version in case you want to return to a previous version
+* Minor user interface redesign
+* Alternate method for aura activation, hopefully reducing instances where aura activation steals focus
+* Identifier expressions for image and text auras were not evaluated properly
+
+# 1.0.4.3
+
+Released 8 June 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.4.3/Triggernometry_1_0_4_3.zip
+
+* Special variable _ffxivparty now exposes level and position (x, y, z) as well
+* Special variable ffxiventity allows access to any entity by name (for example, ${_ffxiventity[Titan].x}), exposing all the same properties as _ffxivparty
+* Discord webhook action has the option to send the message as a TTS message
+* Delete key is now accepted input on relevant views, corresponding to hitting the Remove button
+* Log message action to assist with debugging triggers
+
+# 1.0.4.2
+
+Released 3 May 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.4.2/Triggernometry_1_0_4_2.zip
+
+* UI bug on force trigger checkboxes, not properly applied when opening edit dialog
+* Width and height update expressions didn't work for text auras, now they do
+* Action for disabling all text auras didn't work properly
+* HexToDec numeric function to convert hexadecimal values into decimal values
+* If numeric function for comparison, for example if(3>2,4,5)
+* Trigger action to allow clearing all queued actions from all triggers
+* Button for resetting all variables
+
+# 1.0.4.1
+
+Released 3 March 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.4.1/Triggernometry_1_0_4_1.zip
+
+* Trigger actions and conditions can now be copypasted
+* Minor user interface adjustments
+* Fixed an issue which prevented job based filtering from working properly
+* Fixed an error when trying to open the font dialog when the font size hasn't been initialized
+
+# 1.0.4.0
+
+Released 28 February 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.4.0/Triggernometry_1_0_4_0.zip
+
+* Text aura to go along with image aura
+* Special variable _ffxivparty to allow access to party member information (HP/TP/MP, name, and job)
+* Expression ${numeric:...} allowing you to evaluate a numeric expression in any string expression
+* Expression ${string:...} allowing you to evaluate a string expression in any numeric expression
+* Numeric function round(x) is available in round(x, y) form as well, allowing rounding to specified number of decimals (y)
+* Action conditions are now correctly evaluated when the action is about to be executed, not when the trigger fires
+* Fixed a minor description display bug on actions with execution delay and conditions
+
+# 1.0.3.3
+
+Released 22 January 2018, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.3.3/Triggernometry_1_0_3_3.zip
+
+* Discord webhook operation is now available - announce those shameful Twister deaths to your whole Discord server!
+* Conditions can now be attached to trigger actions as well and not just triggers themselves, allowing for some additional control flow 
+* Firing triggers through actions now has more granular control over which restrictions (if any) should be skipped
+* Benchmark features a better breakdown on what evaluation time is spent on
+* Benchmark results can now be copied to clipboard
+* Trying to use Triggernometry on a system with no Windows Media Player was impossible, will now fall back to ACT hooks for sound playback
+* Deleting a trigger action failed to refresh the action list if the list had more items that could be displayed
+* Deleting a trigger condttion failed to refresh the condition list if the list had more items that could be displayed 
+* Right-click menu on trigger condttion list works properly now
+
+# 1.0.3.2
+
+Released 24 November 2017, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.0.3.2/Triggernometry_1_0_3_2.zip
+
+* Trigger copy/paste now available
+* Aura windows no longer appear when alt-tabbing
+* Aura opacity set to 100 instead of blank (0) when using the guide for placement
+* "Disable all auras" action
+* "Unset all variables" action
+* Special variable ${_ffxivplayer} for retrieving current character name in FFXIV
+* Removed unnecessary logging regarding triggers with disabled parent folders
