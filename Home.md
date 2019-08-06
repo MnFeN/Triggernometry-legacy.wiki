@@ -1,6 +1,6 @@
 ![](https://cdn.discordapp.com/attachments/374517624228544514/399216250057916436/unknown.png)
 
-Triggernometry is a plugin for [https://advancedcombattracker.com/ Advanced Combat Tracker], intended to extend its built-in trigger system with a variety of different actions and configuration options. For example, variables and conditions are supported, whereas the original system can't maintain state information.
+Triggernometry is a plugin for [Advanced Combat Tracker](https://advancedcombattracker.com/), intended to extend its built-in trigger system with a variety of different actions and configuration options. For example, variables and conditions are supported, whereas the original system can't maintain state information.
 
 ## Latest version
 
