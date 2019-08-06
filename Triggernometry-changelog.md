@@ -1,4 +1,4 @@
-[[Triggernometry]] version history and downloads are not available for versions prior to 1.0.3.2.
+Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
 # 1.0.9.6
