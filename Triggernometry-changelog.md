@@ -1,7 +1,7 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
-# 1.0.9.6
+# 1.1.0.0
 
 Not released yet.
 
@@ -12,6 +12,7 @@ Not released yet.
 * Fixed an issue where text underline and strikeout didn't work in hardware acceleration
 * Repositories now support UTF-8, allowing Japanese characters and such to go through properly
 * Added special variable _fps to retrieve FPS information when hardware acceleration is turned on
+* Removal of obfuscation and transition to open source
 
 # 1.0.9.5
 
