@@ -1,9 +1,15 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
-# 1.1.0.0
+# 1.1.0.1
 
 Not released yet.
+
+* Fixed an issue where the taskbar was getting hidden when using hardware acceleration
+
+# 1.1.0.0
+
+Released 7th July 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.0/Triggernometry_1_1_0_0.zip
 
 * Fixed crashes and resource leaks which occurred in hardware acceleration mode
 * Fixed an error which caused manually added repositories to emit an error when saving configuration
