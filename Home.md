@@ -4,7 +4,7 @@ Triggernometry is a plugin for [Advanced Combat Tracker](https://advancedcombatt
 
 ## Latest version
 
-The latest version is currently **1.0.9.0**, and it's available at: https://t.co/QK8XZZ8svG
+The latest version is currently **1.1.0.0**, and it's available at: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.0/Triggernometry_1_1_0_0.zip
 
 For version details and download links to older versions, head over to [[Triggernometry changelog]]. For known issues, and planned features/updates, head over to [[Triggernometry to-do]].
 
