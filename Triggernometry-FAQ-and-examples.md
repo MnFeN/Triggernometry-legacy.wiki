@@ -1,6 +1,6 @@
 This page includes some answers to commonly asked questions, examples on how to use Triggernometry, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some functions and properties may not be available at all on older versions.
 
-Current documentation version: v1.0.9.1
+Current documentation version: v1.1.0.1
 
 # Reference
 
@@ -112,6 +112,7 @@ padright(character code, length) = pads the value to the given length from the r
 substring(start) = returns a substring of value starting from the given index
 substring(start, length) = returns a substring of value starting from the given index and containing up to the given length of characters
 indexof(string) = returns the index of the search string within the given value
+lastindexof(string) = returns the last index of the search string within the given value
 trim = trims whitespace from both sides of the value
 trim(character code, character code, ...) = trims the given characters from both sides of the value
 trimleft = trims whitespace from the left side of the value
@@ -131,6 +132,7 @@ ${var:xxx} = retrieve variable xxx value
 ${evar:xxx} = check if variable xxx exists (1 = exists, 0 = doesn't exist)
 ${lvar:xxx.size} = returns the size of the list variable xxx
 ${lvar:xxx.indexof(hello warudo)} = searches for the given string (in this example, "hello warudo"), and returns the index number of the first instance found, or zero if not found
+${lvar:xxx.lastindexof(hello warudo)} = searches for the given string (in this example, "hello warudo"), and returns the index number of the last instance found, or zero if not found
 ${lvar:xxx[1]} = retrieves the value in the 1st index of the list variable xxx
 ${lvar:xxx[2]} = retrieves the value in the 2nd index of the list variable xxx
 ${lvar:xxx[last]} = retrieves the value in the last index of the list variable xxx
