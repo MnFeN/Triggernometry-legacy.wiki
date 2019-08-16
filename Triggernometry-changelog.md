@@ -3,8 +3,14 @@ Triggernometry version history and downloads are not available for versions prio
 
 # 1.1.0.1
 
-Not released yet.
+Released 16th August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.1/Triggernometry_1_1_0_1.zip
 
+* Action settings can now be viewed in read-only mode on remote triggers
+* Gif loading improved slightly, still not a final fix for some transparency issues
+* Collapse all now available on main tree context menu
+* Aura rendering order fixed
+* Lvar functions now include lastindexof
+* String functions now include lastindexof
 * Fixed an issue where the taskbar was getting hidden when using hardware acceleration
 
 # 1.1.0.0
