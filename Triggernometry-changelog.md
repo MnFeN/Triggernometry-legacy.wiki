@@ -15,7 +15,7 @@ Released 16th August 2019, download: https://github.com/paissaheavyindustries/Tr
 
 # 1.1.0.0
 
-Released 7th July 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.0/Triggernometry_1_1_0_0.zip
+Released 7th August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.0/Triggernometry_1_1_0_0.zip
 
 * Fixed crashes and resource leaks which occurred in hardware acceleration mode
 * Fixed an error which caused manually added repositories to emit an error when saving configuration
