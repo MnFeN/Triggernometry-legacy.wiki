@@ -1,6 +1,13 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.0.2
+
+Not released yet.
+
+* Hardware acceleration mode split from fullscreen, should fix the taskbar issue
+* Performance increases in hardware acceleration mode
+
 # 1.1.0.1
 
 Released 16th August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.1/Triggernometry_1_1_0_1.zip
