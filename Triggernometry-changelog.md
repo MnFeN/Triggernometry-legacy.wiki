@@ -5,7 +5,7 @@ Triggernometry version history and downloads are not available for versions prio
 
 Not released yet.
 
-* Hardware acceleration mode split from fullscreen, should fix the taskbar issue
+* Hardware acceleration mode auras split and no longer fullscreen, should fix the taskbar issue
 * Performance increases in hardware acceleration mode
 * Aura parameters are accessible in hardware acceleration mode as well
 
