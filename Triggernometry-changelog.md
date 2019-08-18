@@ -8,6 +8,7 @@ Not released yet.
 * Hardware acceleration mode auras split and no longer fullscreen, should fix the taskbar issue
 * Performance increases in hardware acceleration mode
 * Aura parameters are accessible in hardware acceleration mode as well
+* Window title can now be specified for showing/hiding auras
 
 # 1.1.0.1
 
