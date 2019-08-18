@@ -3,7 +3,7 @@ Triggernometry version history and downloads are not available for versions prio
 
 # 1.1.0.2
 
-Not released yet.
+Released 18th August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.2.0.1/Triggernometry_1_1_0_2.zip
 
 * Hardware acceleration mode auras split and no longer fullscreen, should fix the taskbar issue
 * Performance increases in hardware acceleration mode
