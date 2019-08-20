@@ -9,6 +9,7 @@ Not released yet.
 * Read only mode doesn't disable controls anymore, allowing copying trigger and action parameters
 * Mouse location now displayed when editing aura actions
 * Expand all now available on main tree context menu
+* Fixed an issue where the status bar sometimes lingered after repository updates instead of going away
 
 # 1.1.0.2
 
