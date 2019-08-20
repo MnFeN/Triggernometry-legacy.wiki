@@ -1,6 +1,13 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.0.3
+
+Not released yet.
+
+* Mouse location now displayed when editing aura actions
+* Expand all now available on main tree context menu
+
 # 1.1.0.2
 
 Released 18th August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.2/Triggernometry_1_1_0_2.zip
