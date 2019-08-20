@@ -5,6 +5,7 @@ Triggernometry version history and downloads are not available for versions prio
 
 Not released yet.
 
+* Aura hiding now monitors target window focus as well, not just maximized/minimized state
 * Read only mode doesn't disable controls anymore, allowing copying trigger and action parameters
 * Mouse location now displayed when editing aura actions
 * Expand all now available on main tree context menu
