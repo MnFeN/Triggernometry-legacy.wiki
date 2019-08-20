@@ -10,6 +10,7 @@ Not released yet.
 * Mouse location now displayed when editing aura actions
 * Expand all now available on main tree context menu
 * Fixed an issue where the status bar sometimes lingered after repository updates instead of going away
+* Log now includes trigger IDs as well, so it's easier to spot duplicate triggers with same name etc
 
 # 1.1.0.2
 
