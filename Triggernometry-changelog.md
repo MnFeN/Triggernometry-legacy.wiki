@@ -3,7 +3,7 @@ Triggernometry version history and downloads are not available for versions prio
 
 # 1.1.0.3
 
-Not released yet.
+Released 23rd August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.3/Triggernometry_1_1_0_3.zip
 
 * Ffxivparty and ffxiventity include a new property "role", which will give you either "Tank", "Healer", "DPS", "Crafter", "Gatherer" (blank if not available).
 * Aura hiding now monitors target window focus as well, not just maximized/minimized state
@@ -12,6 +12,7 @@ Not released yet.
 * Expand all now available on main tree context menu
 * Fixed an issue where the status bar sometimes lingered after repository updates instead of going away
 * Log now includes trigger IDs as well, so it's easier to spot duplicate triggers with same name etc
+* Fixed a resource leak and a following crash in hardware acceleration mode
 
 # 1.1.0.2
 
