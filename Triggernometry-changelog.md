@@ -3,7 +3,7 @@ Triggernometry version history and downloads are not available for versions prio
 
 # 1.1.1.0
 
-Released 23rd August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.1.0/Triggernometry_1_1_1_0.zip.zip
+Released 31st October 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.1.0/Triggernometry_1_1_1_0.zip.zip
 
 * Party member sorting is now more consistent with FFXIV's own sorting
 * Fixes crashing with the show/hide on window focus change
