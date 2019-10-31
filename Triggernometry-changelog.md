@@ -1,6 +1,18 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.1.0
+
+Released 23rd August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.1.0/Triggernometry_1_1_1_0.zip.zip
+
+* Party member sorting is now more consistent with FFXIV's own sorting
+* Fixes crashing with the show/hide on window focus change
+* Aura disable actions now have the option to disable by regular expression
+* FFXIV variables now return more sensible defaults, string values are empty string and numeric values are zeroes (for example, referring to the inparty variable of a nonexistent party member will now return 0, instead of just empty)
+* Special variables _triggername and _triggerid to refer to the name and ID of the related trigger
+* SharpDX is now embedded removing the need to play around with external files
+* Columns in variable view are now resizable
+
 # 1.1.0.3
 
 Released 23rd August 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.0.3/Triggernometry_1_1_0_3.zip
