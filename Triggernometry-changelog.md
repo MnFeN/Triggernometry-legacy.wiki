@@ -1,6 +1,17 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.1.1
+
+Released 2nd November 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.1.1/Triggernometry_1_1_1_1.zip
+
+* Added developer mode which hides some of the more advanced options
+* Added an option to force fire trigger to main view context menu
+* Added a trigger-specific option to autofire trigger after it has been edited
+* Added a notification button to top-right corner when Triggernometry wants attention
+* Fixed a minor display issue with aura disable action description
+* Version checks are now asynchronous so Triggernometry doesn't lock up on slow responses
+
 # 1.1.1.0
 
 Released 31st October 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.1.0/Triggernometry_1_1_1_0.zip.zip
