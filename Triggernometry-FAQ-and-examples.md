@@ -225,6 +225,7 @@ heading = Heading of the entity in radians (South 0, North ±PI)
 targetid = Hexadecimal ID of the actor currently selected as target (0 is there is no target selected)
 casttargetid = Hexadecimal ID of the actor the current cast is targetting (0 is there is no cast in progress)
 distance = Distance from the main combatant (you) to the entity
+role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or blank if not available)
 ```
 
 ## Action types
