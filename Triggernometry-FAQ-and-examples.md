@@ -1,6 +1,6 @@
 This page includes some answers to commonly asked questions, examples on how to use Triggernometry, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some functions and properties may not be available at all on older versions.
 
-Current documentation version: v1.1.0.1
+Current documentation version: v1.1.1.1
 
 # Reference
 
@@ -150,6 +150,8 @@ _event = Full event text which fired the trigger (only valid in the context of t
 _incombat = Flag determining if there is an active combat encounter (0 = not in combat, 1 = currently in combat)
 _since = Number of seconds since the trigger fired (only valid in the context of that specific trigger)
 _sincems = Number of milliseconds since the trigger fired (only valid in the context of that specific trigger)
+_triggerid = Unique ID of the trigger (only valid in the context of that specific trigger)
+_triggername = Name of the trigger (only valid in the context of that specific trigger)
 _timestamp = UNIX timestamp of the moment the trigger fired (only valid in the context of that specific trigger)
 _timestampms = UNIX timestamp of the moment the trigger fired (only valid in the context of that specific trigger) in milliseconds
 _systemtime = UNIX timestamp of the current system time
