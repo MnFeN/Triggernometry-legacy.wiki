@@ -20,11 +20,14 @@ Released 24th November 2019, download: https://github.com/paissaheavyindustries/
 * added syntax etvar for checking the existing of a table variable
 * all clipboard operations are now in Unicode
 * reduced config/export size to about one third of previous size
+* reduced plugin size to about one half of previous size
 * configuration now has options for item-specific cache expiry (by default cache expiry for non-JSON is 360 days, JSON is 7 days)
 * folders with active restrictions applied will now appear purple instead of blue
 * changed trigger autofire and context menu fire to work on live values, instead of test values
 * add more sensible warnings and errors when plugin is updated without restarting ACT in between
+* add more details to aura update related exceptions
 * fixed a crash that occurred when the action delay resolved into an invalid value
+* fixes expression on the action descriptor for disabling text aura by regex
 * fixed an issue that prevented text auras to be disabled via regular expressions
 
 # 1.1.2.0
