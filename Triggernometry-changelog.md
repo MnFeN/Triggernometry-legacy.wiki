@@ -1,6 +1,36 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.2.1
+
+Released 24th November 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.2.1/Triggernometry_1_1_2_1.zip
+
+* added table variables with column and row based lookups
+* added an action type for file operations (read only, will be expanded in the future)
+* added special variable _actionhistory to check if another action in the context of the same trigger was executed or not
+* added a search function to help locate triggers, actions, or actions properties
+* added option to unset scalar and list variables via regular expressions
+* added option to cache JSON request responses to disk
+* added a sequential execution mode guaranteering action execution order and enabling proper dynamic delays between actions
+* added special variable _env to access environment variables
+* added caching for remote sound files
+* added syntax tvar for accessing table variables (tvar:variablename[column number][row number])
+* added syntax tvarcl for accessing values of a single column by seeking columns by content (tvarcl:variablename[My Column Header Text][row number])
+* added syntax tvarrl for accessing values of a single row by seeking rows by content (tvarrl:variablename[My Row Header Text][column number])
+* added syntax etvar for checking the existing of a table variable
+* all clipboard operations are now in Unicode
+* reduced config/export size to about one third of previous size
+* configuration now has options for item-specific cache expiry (by default cache expiry for non-JSON is 360 days, JSON is 7 days)
+* folders with active restrictions applied will now appear purple instead of blue
+* changed trigger autofire and context menu fire to work on live values, instead of test values
+* add more sensible warnings and errors when plugin is updated without restarting ACT in between
+* fixed a crash that occurred when the action delay resolved into an invalid value
+* fixed an issue that prevented text auras to be disabled via regular expressions
+
+# 1.1.2.0
+
+No public release, this was a test version.
+
 # 1.1.1.1
 
 Released 2nd November 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.1.1/Triggernometry_1_1_1_1.zip
