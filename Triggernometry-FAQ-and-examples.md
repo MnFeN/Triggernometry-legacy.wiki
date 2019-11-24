@@ -1,6 +1,6 @@
 This page includes some answers to commonly asked questions, examples on how to use Triggernometry, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some functions and properties may not be available at all on older versions.
 
-Current documentation version: v1.1.1.1
+Current documentation version: v1.1.2.1
 
 # Reference
 
@@ -137,6 +137,14 @@ ${lvar:xxx[1]} = retrieves the value in the 1st index of the list variable xxx
 ${lvar:xxx[2]} = retrieves the value in the 2nd index of the list variable xxx
 ${lvar:xxx[last]} = retrieves the value in the last index of the list variable xxx
 ${elvar:xxx} = check if list variable xxx exists (1 = exists, 0 = doesn't exist)
+${tvar:xxx.width} = returns the width (number of columns) of the table variable xxx
+${tvar:xxx.height} = returns the height (number of rows) of the table variable xxx
+${tvar:xxx[2][4]} = retrieves the value in the 2nd column, 4th row of the table variable xxx
+${tvar:xxx[last][2]} = retrieves the value in the last column of row 2 of the table variable xxx
+${tvar:xxx[2][last]} = retrieves the value in the last row of column 2 of the table variable xxx
+${tvarcl:xxx[My Column Name][3]} = performs a column based lookup (first row is header row), and retrieves the value of the 3rd row of that column
+${tvarrl:xxx[My Column Name][3]} = performs a row based lookup (first column is header column), and retrieves the value of the 2nd column of that row
+${etvar:xxx} = check if table variable xxx exists (1 = exists, 0 = doesn't exist)
 ${func:xxx(yyy):zzz} = execute function xxx (with arguments yyy, if any are needed) on value zzz
 ```
 
