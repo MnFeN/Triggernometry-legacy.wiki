@@ -171,6 +171,7 @@ _screenwidth = The width of the primary monitor in pixels
 _screenheight = The height of the primary monitor in pixels
 _lastencounter = ACT DPS information from the last encounter in default miniparse format
 _activeencounter = ACT DPS information from the ongoing encounter in default miniparse format
+_env[varname] = Retrieves the value of the specified environment variable
 ```
 
 In the context of auras, you will also have access to these variables to refer to the current parameters of the aura (valid within the context of that aura only):
@@ -253,10 +254,12 @@ role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or bla
 * **Discord webhook** = Send a message to Discord through a Discord webhook. The message can optionally be sent as a TTS message. Message length is limited to 2000 characters.
 * **Text aura operation** = Text auras are essentially text displayed on your screen, making it possible to implement countdowns, text messages, and such. The aura system works by unique identifiers, where one instance of a text block has an unique name. This allows you to refer to a specific text block, when you want to adjust its position or other parameters.
 * **Log message** = Allows you to log something into Triggernometry's own log, or emit a log line that will be processed like it came from ACT itself. Can be useful for debugging complicated triggers, or firing off triggers by constructing your own trigger phrase.
-* **List variable operation** = Provides list operations, such as insertion, removal, join. List variables exist separately from scalar variables, so it's possible to have a scalar variable and a list variable with the same name.
+* **List variable operation** = Provides list operations, such as insertion, removal, join. List variables exist separately from other variables, so it's possible to have for example a scalar variable and a list variable with the same name.
 * **OBS remote control operation** = Allows you to remote control OBS to start/stop recording, streaming, replay buffer, and switching scenes on the fly. Can be used to make triggers that auto-record pulls or certain parts of the fight, or switch scenes based on what's happening. Requires the installation of OBS Websocket plugin for OBS, available from: https://obsproject.com/forum/resources/obs-websocket-remote-control-of-obs-studio-made-easy.466. Triggernometry connects to default port, which is 4444.
 * **Generic JSON operation** = Allows you to send a JSON payload to an endpoint, and optionally fire a log line based on the response received from the endpoint.
 * **Send window message** = Provides the opportunity to send an arbitrary window message to a named window.
+* **File operation** = Allows you to read local or remote files into scalar, list, and table variables
+* **Table variable operation** = Provides table operations, such as resize, append. Table variables exist separately from other variables, so it's possible to have for example a scalar variable and a table variable with the same name.
 
 # Questions and examples
 
