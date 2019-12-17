@@ -1,6 +1,6 @@
 This page includes some answers to commonly asked questions, examples on how to use Triggernometry, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some functions and properties may not be available at all on older versions.
 
-Current documentation version: v1.1.2.1
+Current documentation version: v1.1.3.0
 
 # Reference
 
@@ -201,6 +201,8 @@ _ffxiventity = A special array-type variable that represents all currently known
 _ffxivplayer = Shorthand for your name of your currently logged in character, superceded by _ffxivparty but still maintained for backward compatibility
 _ffxivtime = Gives you the current Eorzean time in minutes (0 = midnight, 720 = noon)
 _ffxivpartyorder = Provides some debug information about the current party order
+_ffxivprocid = Process ID of the instance FFXIV ACT plugin is listening to
+_ffxivprocname = Process name of the instance FFXIV ACT plugin is listening to
 ```
 
 Both _ffxivparty and _ffxiventity can be addressed through several methods:
@@ -260,6 +262,7 @@ role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or bla
 * **Send window message** = Provides the opportunity to send an arbitrary window message to a named window.
 * **File operation** = Allows you to read local or remote files into scalar, list, and table variables
 * **Table variable operation** = Provides table operations, such as resize, append. Table variables exist separately from other variables, so it's possible to have for example a scalar variable and a table variable with the same name.
+* **Mutex operation** = Makes it possible to have mutual exclusion control over trigger execution or a protected section inside a trigger.
 
 # Questions and examples
 
