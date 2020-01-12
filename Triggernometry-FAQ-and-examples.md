@@ -153,7 +153,7 @@ ${func:xxx(yyy):zzz} = execute function xxx (with arguments yyy, if any are need
 Triggernometry generates several special variables, which can be used in your conditions, callouts and such. They are used as any other reference (for example, ${_since}). The list is as follows:
 
 ```
-_duration = Duration of the current encounter in ACT, returns 0 if there is no active encounter
+_duration = Duration of the current encounter in ACT in seconds, returns 0 if there is no active encounter
 _event = Full event text which fired the trigger (only valid in the context of that specific trigger)
 _incombat = Flag determining if there is an active combat encounter (0 = not in combat, 1 = currently in combat)
 _since = Number of seconds since the trigger fired (only valid in the context of that specific trigger)
