@@ -179,8 +179,8 @@ In the context of auras, you will also have access to these variables to refer t
 ```
 _x = Current X position
 _y = Current Y position
-_width = Current width
-_height = Current height
+_w or _width = Current width
+_h or _height = Current height
 _opacity = Current opacity in % (0 ... 100)
 ```
 
