@@ -423,9 +423,11 @@ To accomplish this, uncheck the asynchronous option on the action itself. When y
 
 You can add a custom callback to Triggernometry through the following:
 
-`public delegate void CustomCallbackDelegate(object o, string param);`
-`public int RegisterNamedCallback(string name, CustomCallbackDelegate callback, object o)`
-`public void UnregisterNamedCallback(int id)`
+```
+public delegate void CustomCallbackDelegate(object o, string param);
+public int RegisterNamedCallback(string name, CustomCallbackDelegate callback, object o)
+public void UnregisterNamedCallback(int id)
+```
 
 You RegisterNamedCallback the delegate you want Triggernometry to invoke, and then on Triggernometry side you create a trigger with a named callback action, specifying the name of your registered callback. In the callback action you are also able to specify a string parameter to construct and pass to your callback. The reference to object o will also be stored and passed back to your callback when it gets invoked.
 
