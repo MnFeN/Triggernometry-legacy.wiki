@@ -1,6 +1,6 @@
 This page includes some answers to commonly asked questions, examples on how to use Triggernometry, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some functions and properties may not be available at all on older versions.
 
-Current documentation version: v1.1.3.0
+Current documentation version: v1.1.3.1
 
 # Reference
 
@@ -418,3 +418,17 @@ In most cases, this is not a problem, and you don't have to worry about this. If
 To accomplish this, uncheck the asynchronous option on the action itself. When you do this, it means that Triggernometry will not allow the execution of other actions when that action is being executed. Actions are executed neatly one by one. Turning the option off is not recommended for everything though - if Triggernometry has to wait around a lot, then it runs the risk of falling behind. Change the execution to synchronous only for those actions where the order of execution really matters.
 
 ![](https://cdn.discordapp.com/attachments/570962812004991018/570975529201827861/unknown.png)
+
+## How can I get Triggernometry to fire my own code as trigger action?
+
+You can add a custom callback to Triggernometry through the following:
+
+`public delegate void CustomCallbackDelegate(object o, string param);`
+`public int RegisterNamedCallback(string name, CustomCallbackDelegate callback, object o)`
+`public void UnregisterNamedCallback(int id)`
+
+You RegisterNamedCallback the delegate you want Triggernometry to invoke, and then on Triggernometry side you create a trigger with a named callback action, specifying the name of your registered callback. In the callback action you are also able to specify a string parameter to construct and pass to your callback. The reference to object o will also be stored and passed back to your callback when it gets invoked.
+
+RegisterNamedCallback returns you an unique identifier you can later use with UnregisterNamedCallback, if you no longer want the callback to be invoked. Multiple callbacks can be registered with the same name, in which case they will all be invoked.
+
+You can RegisterNamedCallback at any time, before Triggernometry has finished InitPlugin - any registrations made before InitPlugin will be applied when InitPlugin gets executed.
