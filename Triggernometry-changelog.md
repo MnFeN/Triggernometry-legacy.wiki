@@ -1,6 +1,21 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.3.1
+
+Released 26th March 2020, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.3.1/Triggernometry_1_1_3_1.zip
+
+* implemented placeholder action that does nothing (can be used to comment long/complicated triggers)
+* implemented named callback action and named callbacks
+* added named callback view to triggernometry state window
+* log message action now includes a logging level option
+* test input box now includes an option to send messages to a specific source (normal log lines, ffxiv network lines)
+* ffxiv state updates are now done on every request, instead of updating only every second
+* added dec2hex function
+* new configuration option to log variable expansions, to cut down on the log noise
+* fixed an issue where ffxiv network log lines had the first field truncated if it started with 0
+* all forms of width and height (w/h/width/height) are available
+
 # 1.1.3.0
 
 Released 17th December 2019, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.3.0/Triggernometry_1_1_3_0.zip
