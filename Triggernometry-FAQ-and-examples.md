@@ -107,6 +107,7 @@ To use these functions, the calling convention is ${func:function name(any param
 toupper = changes given value to uppercase
 tolower = changes given value to lowercase
 length = returns the length of the value
+dec2hex = converts the given base 10 value to its base 16 representation
 padleft(character code, length) = pads the value to the given length from the left side with the character defined by the character code
 padright(character code, length) = pads the value to the given length from the right side with the character defined by the character code
 substring(start) = returns a substring of value starting from the given index
@@ -263,6 +264,8 @@ role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or bla
 * **File operation** = Allows you to read local or remote files into scalar, list, and table variables
 * **Table variable operation** = Provides table operations, such as resize, append. Table variables exist separately from other variables, so it's possible to have for example a scalar variable and a table variable with the same name.
 * **Mutex operation** = Makes it possible to have mutual exclusion control over trigger execution or a protected section inside a trigger.
+* **Named callback** = Allows you to register your code as callbacks into Triggernometry, and then have callbacks executed as Triggernometry actions.
+* **Placeholder** = Just a placeholder to comment code and organize longer and more complicated triggers.
 
 # Questions and examples
 
