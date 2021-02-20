@@ -395,11 +395,11 @@ You will generally be the first party member, so ${_ffxivplayer} is functionally
 
 Triggernometry also exposes _ffxiventity, which works similar to _ffxivparty, except you can refer to any entity in the game world. Indexing is done by name or hexadecimal ID, so for example ${_ffxiventity[Titan].x} would return the X position of Titan. If there are multiple entities with the same name, the first one seen by the plugin will be returned.
 
-For more information on available properties and addressing, please head over to [[Triggernometry_FAQ_and_examples#Final_Fantasy_XIV]].
+For more information on available properties and addressing, please head over to [Game-specific special variables](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#game-specific-special-variables).
 
 ## List variables
 
-List variables provide an array structure for storage, and some utility additional functions. Scalar variables and list variables exist in different pools, so it's possible to have a scalar variable and a list variable with the same name existing at the same time. To refer to list variables, the expression are somewhat similar to scalar variable ([[Triggernometry_FAQ_and_examples#Markup_reference]]).
+List variables provide an array structure for storage, and some utility additional functions. Scalar variables and list variables exist in different pools, so it's possible to have a scalar variable and a list variable with the same name existing at the same time. To refer to list variables, the expression are somewhat similar to scalar variable ([Markup reference](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#markup-reference)).
 
 Visual examples of some list manipulation operations:
 
