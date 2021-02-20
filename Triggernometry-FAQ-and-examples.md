@@ -377,7 +377,7 @@ The best way to do this is to make a trigger which contains all the operations y
 
 ![](https://cdn.discordapp.com/attachments/570962812004991018/601418229780316190/unknown.png)
 
-== Is it possible to make a trigger fire when I'm on a specific job or jobs? ==
+## Is it possible to make a trigger fire when I'm on a specific job or jobs?
 
 Yes - the option for this exists under folder settings, in the "Final Fantasy XIV" tab. It's possible to limit to any combat, crafting, or crafting job, and the setting applies to all triggers and subfolders inside the folder. The restriction is implicitly recursive, meaning that all subfolders will have the same restrictions in place even though they might not be explicitly defined for those subfolders. This also means that you can't ease the restriction on any subfolders, even if you would explicitly check more jobs. To enable the feature, simply check the checkbox, and then check any jobs you would like to use the triggers for.
 
