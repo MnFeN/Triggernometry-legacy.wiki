@@ -160,7 +160,7 @@ ${tvar:xxx[2][4]} = retrieves the value in the 2nd column, 4th row of the table 
 ${tvar:xxx[last][2]} = retrieves the value in the last column of row 2 of the table variable xxx
 ${tvar:xxx[2][last]} = retrieves the value in the last row of column 2 of the table variable xxx
 ${tvarcl:xxx[My Column Name][3]} = performs a column based lookup (first row is header row), and retrieves the value of the 3rd row of that column
-${tvarrl:xxx[My Column Name][3]} = performs a row based lookup (first column is header column), and retrieves the value of the 2nd column of that row
+${tvarrl:xxx[My Row Name][2]} = performs a row based lookup (first column is header column), and retrieves the value of the 2nd column of that row
 ${etvar:xxx} = check if table variable xxx exists (1 = exists, 0 = doesn't exist)
 ${func:xxx(yyy):zzz} = execute function xxx (with arguments yyy, if any are needed) on value zzz
 ```
