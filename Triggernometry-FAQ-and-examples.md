@@ -167,6 +167,28 @@ ${etvar:xxx} = check if table variable xxx exists (1 = exists, 0 = doesn't exist
 ${func:xxx(yyy):zzz} = execute function xxx (with arguments yyy, if any are needed) on value zzz
 ```
 
+To reference persistent variables, the same markup as above works, with an extra "p" in the names.
+
+```
+${pvar:xxx} = retrieve persistent variable xxx value 
+${epvar:xxx} = check if persistent variable xxx exists (1 = exists, 0 = doesn't exist)
+${plvar:xxx.size} = returns the size of the persistent list variable xxx
+${plvar:xxx.indexof(hello warudo)} = searches for the given string (in this example, "hello warudo"), and returns the index number of the first instance found, or zero if not found
+${plvar:xxx.lastindexof(hello warudo)} = searches for the given string (in this example, "hello warudo"), and returns the index number of the last instance found, or zero if not found
+${plvar:xxx[1]} = retrieves the value in the 1st index of the persistent list variable xxx
+${plvar:xxx[2]} = retrieves the value in the 2nd index of the persistent list variable xxx
+${plvar:xxx[last]} = retrieves the value in the last index of the persistent list variable xxx
+${eplvar:xxx} = check if persistent list variable xxx exists (1 = exists, 0 = doesn't exist)
+${ptvar:xxx.width} = returns the width (number of columns) of the persistent table variable xxx
+${ptvar:xxx.height} = returns the height (number of rows) of the persistent table variable xxx
+${ptvar:xxx[2][4]} = retrieves the value in the 2nd column, 4th row of the persistent table variable xxx
+${ptvar:xxx[last][2]} = retrieves the value in the last column of row 2 of the persistent table variable xxx
+${ptvar:xxx[2][last]} = retrieves the value in the last row of column 2 of the persistent table variable xxx
+${ptvarcl:xxx[My Column Name][3]} = performs a column based lookup (first row is header row), and retrieves the value of the 3rd row of that column
+${ptvarrl:xxx[My Row Name][2]} = performs a row based lookup (first column is header column), and retrieves the value of the 2nd column of that row
+${eptvar:xxx} = check if persistent table variable xxx exists (1 = exists, 0 = doesn't exist)
+```
+
 ## Special variables
 
 Triggernometry generates several special variables, which can be used in your conditions, callouts and such. They are used as any other reference (for example, ${_since}). The list is as follows:
