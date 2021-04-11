@@ -1,6 +1,32 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.4.1
+
+Released 11th March 2021, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.4.1/Triggernometry_1_1_4_1.zip
+
+(collection of features and upgrades over several beta releases, may have missed something!)
+
+* mouse click operation
+* persistent variables
+* added string compare function
+* HTTP method added to JSON action
+* custom payload added to OBS action
+* search text box now in focus when opening search form
+* attempt to automatically recover from broken configs
+* various table variable fixes
+* added a check that a node was actually selected in tree
+* welcome screen reworked to be more helpful and to not hide the start button
+* network line format fixes
+* multi-line text auras
+* fixed exception on repo refresh
+* fixed exception on text auras with zero width
+* zone locking with zone ID
+* SSL change to play nice with Windows 7
+* test input now remembers what you gave it last time
+* zone-locked triggers properly respect the zone given in test input
+* headers can be specified on JSON operation
+
 # 1.1.3.1
 
 Released 26th March 2020, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.3.1/Triggernometry_1_1_3_1.zip
