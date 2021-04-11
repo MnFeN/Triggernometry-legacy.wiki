@@ -137,6 +137,8 @@ trimleft(character code, character code, ...) = trims the given characters from 
 trimright = trims whitespace from the right side of the value
 trimright(character code, character code, ...) = trims the given characters from the right side of the value
 format(type, format string) = formats the value to the .Net type and specified format string, for example: ${func:format(System.Double,"0.0"):1213131}
+compare(stringtocompare) = case sensitive string compare (-1 = string lower in alphabetical order, 0 = strings equal, 1 = string higher)
+compare(stringtocompare, ignorecase) = case (in)sensitive string compare (-1 = string lower in alphabetical order, 0 = strings equal, 1 = string higher)
 ```
 
 ## Markup reference
@@ -220,6 +222,7 @@ _ffxivtime = Gives you the current Eorzean time in minutes (0 = midnight, 720 = 
 _ffxivpartyorder = Provides some debug information about the current party order
 _ffxivprocid = Process ID of the instance FFXIV ACT plugin is listening to
 _ffxivprocname = Process name of the instance FFXIV ACT plugin is listening to
+_ffxivzoneid = ID of the current ingame zone
 ```
 
 Both _ffxivparty and _ffxiventity can be addressed through several methods:
