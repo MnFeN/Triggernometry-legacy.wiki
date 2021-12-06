@@ -1,6 +1,20 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.4.4
+
+Released 6th December 2021, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.4.4/Triggernometry_1_1_4_4.zip
+
+(collection of features and upgrades over several beta releases, may have missed something!)
+
+* reaper and sage added
+* supports new ACT FFXIV plugin
+* autocomplete on expression fields
+* new functions: hex2float, hex2double, float2hex, double2hex
+* convenience functions for specific data lengths: dec2hex2, dec2hex4, dec2hex8
+* new event source "ACT" for triggers, this will correspond to ACT events. currently emits events "OnCombatStart" and "OnCombatEnd"
+* math functions max and min now accept an arbitrary number of parameters
+
 # 1.1.4.1
 
 Released 11th March 2021, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.4.1/Triggernometry_1_1_4_1.zip
