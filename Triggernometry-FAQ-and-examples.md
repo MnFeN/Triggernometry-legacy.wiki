@@ -15,6 +15,7 @@ Current documentation version: v1.1.4.1
   * [Special variables](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#special-variables)
   * [Game-specific special variables](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#game-specific-special-variables)
   * [Action types](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#action-types)
+  * [Scripting](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#scripting)
 
 * [Questions and examples](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#questions-and-examples)
 
