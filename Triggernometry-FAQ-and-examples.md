@@ -289,7 +289,7 @@ role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or bla
 * **Launch process** = Launches an external process with the given command-line parameters. ''Please be aware that there is a risk you may cause damage to your computer with this option - use only when you are sure of what you are doing!''
 * **Trigger operation** = Allows you to perform actions related to triggers. It's possible to enable and disable a trigger, fire another trigger with custom text, and to cancel all queued actions from a specified trigger. The latter option is useful if you have many delayed actions queued from other triggers. Using the option to fire a trigger features options for bypassing conditions and checks; for example, you can force fire a trigger while ignoring its conditions, while still processing its regular expression.
 * **Send keypresses to active window** = Sends keypresses to active window. Before you ask, the feature is not reliable or accurate enough to make the game play itself for you; the resolution of the timers and the general unreliability of the mechanism means it's unusable for that purpose. For example, simply using the keyboard yourself at the same time is enough to throw the keypresses off. It's possible to send the keypress through SendKeys, or as a window message. The format of the SendKeys keypress string is described here: https://msdn.microsoft.com/en-us/library/system.windows.forms.sendkeys.send.aspx
-* **Execute script** = Executes a C# or VB.Net script. The script code will be compiled on every execution, and then executed if successful. You'll also have to manually supply a comma-separated list of all the assemblies to reference. ''Please be aware that there is a risk you may cause damage to your computer with this option - use only when you are sure of what you are doing!''
+* **Execute script** = Executes a C# script. The script code will be compiled on every execution, and then executed if successful. You'll also have to manually supply a comma-separated list of all the assemblies to reference, although Triggernometry will autoreference whatever assemblies are already loaded in. ''Please be aware that there is a risk you may cause damage to your computer with this option - use only when you are sure of what you are doing!''
 * **Show message box** = Just displays a message box with an OK button.
 * **Scalar variable operation** = Allows you to manipulate scalar variables. If you unset a variable, it will be removed from Triggernometry's variable pool completely. Setting a variable value by string expression will expand all references to variables and named capture groups, but nothing further than that. The result of a string expression like "2+2" will simply be "2+2". With numeric expressions, after variables and named capture groups have been expanded, the expression will be evaluated as a mathematical expression. This means that the result of a numeric expression like "2+2" would be "4".
 * **Image aura operation** = Image auras are essentially images displayed on your screen, making it possible to implement visual triggers. The aura system works by unique identifiers, where one instance of an image has an unique name. This allows you to refer to a specific image, when you want to adjust its position or other parameters.
@@ -307,6 +307,90 @@ role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or bla
 * **Mutex operation** = Makes it possible to have mutual exclusion control over trigger execution or a protected section inside a trigger.
 * **Named callback** = Allows you to register your code as callbacks into Triggernometry, and then have callbacks executed as Triggernometry actions.
 * **Placeholder** = Just a placeholder to comment code and organize longer and more complicated triggers.
+* **Mouse operation** = Enables you to move the mouse pointer and send mouse clicks.
+* **Loop** = Just a placeholder to comment code and organize longer and more complicated triggers.
+
+## Scripting
+
+The scripting action will allow you to run C# scripts, and all Triggernometry internals are generally welcome to be poked. There's also TriggernometryHelpers in the global namespace, containing a bunch of useful states and methods for your leisure:
+
+### Properties
+
+`Dictionary<string, object> Storage`: A storage dictionary for scripts, that will persist and be visible across all scripts and their invocations. You can store script-relevant data such as connection handles and things you want to reuse in other scripts or at a later time here. Scripts are responsible for locking the dictionary themselves!
+
+`Triggernometry.RealPlugin Plugin`: Instance of the actual Triggernometry plugin.
+
+`Triggernometry.Context CurrentContext`: Instance of the trigger firing context in which the script was executed.
+
+### Methods
+
+```
+void PlayTTS(string text)
+void PlaySound(string uri)
+```
+
+Play TTS and sound, respecting Triggernometry's ACT hook settings.
+
+string EvaluateStringExpression(string expr)
+double EvaluateNumericExpression(string expr)
+```
+
+Evaluate expressions such like Triggernometry would on its own expression fields, so you could for example `EvaluateStringExpression("${_ffxivplayer}")`.
+
+```
+string GetScalarVariable(bool persistent, string varname, string defValue = "")
+void SetScalarVariable(bool persistent, string varname, string data)
+VariableList GetListVariable(bool persistent, string varname)
+void SetListVariable(bool persistent, string varname, VariableList data)
+VariableTable GetTableVariable(bool persistent, string varname)
+void SetTableVariable(bool persistent, string varname, VariableTable data)
+```
+
+Manipulate Triggernometry's variables. The first parameter determines if you're playing around with persistent variables or not.
+
+```
+string GetRegexMatch(int idx, string defValue = "")
+string GetRegexMatch(string name, string defValue = "")
+```
+
+Retrieves a capture group from the regex match that fired the trigger (and ran the script), either by index or by name.
+
+### Examples
+
+Show a message box with the player's name:
+
+```
+using System.Windows.Forms;
+MessageBox.Show(TriggernometryHelpers.EvaluateStringExpression("${_ffxivplayer}"));
+```
+
+Say something in TTS if the current player name matches the one in the regular expression capture group:
+
+```
+if (!String.Compare(TriggernometryHelpers.GetRegexMatch("playername"), TriggernometryHelpers.EvaluateStringExpression("${_ffxivplayer}")))
+{
+    TriggernometryHelpers.PlayTTS("hi! it's me!");
+}
+```
+
+Create a custom action and queue/execute it just like Triggernometry would do:
+
+```
+using Triggernometry;
+Action a = new Action();
+a.ActionType = Action.ActionTypeEnum.SystemBeep;
+TriggernometryHelpers.Plugin.QueueAction(TriggernometryHelpers.CurrentContext, TriggernometryHelpers.CurrentContext.trig, null, a, System.DateTime.Now);
+```
+
+Open a WebSocket connection to remote host:
+
+```
+using WebSocketSharp;
+
+WebSocket ws = new WebSocket(@"ws://127.0.0.1:4444");
+ws.Connect();
+ws.Send("hello world!");
+```
 
 # Questions and examples
 
