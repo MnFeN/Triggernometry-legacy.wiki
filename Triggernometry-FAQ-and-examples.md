@@ -331,6 +331,7 @@ void PlaySound(string uri)
 
 Play TTS and sound, respecting Triggernometry's ACT hook settings.
 
+```
 string EvaluateStringExpression(string expr)
 double EvaluateNumericExpression(string expr)
 ```
