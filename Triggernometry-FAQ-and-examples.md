@@ -313,7 +313,15 @@ role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or bla
 
 ## Scripting
 
-The scripting action will allow you to run C# scripts, and all Triggernometry internals are generally welcome to be poked. There's also TriggernometryHelpers in the global namespace, containing a bunch of useful states and methods for your leisure:
+The scripting action will allow you to run C# scripts, and all Triggernometry internals are generally welcome to be poked. Triggernometry will automatically add references in the script environment to all assemblies currently loaded in, so you generally don't need to add references to anything. Finally, Triggernometry will automatically do an implicit "using System;" for every script.
+
+There's also TriggernometryHelpers in the global namespace, containing a bunch of useful states and methods for your leisure.
+
+### Security
+
+The script environment can be pretty powerful, but some of the more spicy namespaces/APIs are restricted by default to be opt-in for users, so no one should accidentally end up running malicious scripts. Scripting security settings are under Triggernometry's configuration, where namespaces can be enabled individually, and separately for local and remote triggers. Also, if ACT running is running as admin, everything will be restricted by default due to elevation making potentially dangerous scripts a considerable bit more dangerous - users will be required to separately allow using APIs when running as admin.
+
+Likewise, by default all remote repositories do not allow script execution, and users are required to explicitly allow script actions' execution on per-repository basis. 
 
 ### Properties
 
