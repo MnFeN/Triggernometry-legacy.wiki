@@ -323,7 +323,7 @@ The script environment can be pretty powerful, but some of the more spicy namesp
 
 Likewise, by default all remote repositories do not allow script execution, and users are required to explicitly allow script actions' execution on per-repository basis. 
 
-### Properties
+### Properties (in TriggernometryHelpers)
 
 `Dictionary<string, object> Storage`: A storage dictionary for scripts, that will persist and be visible across all scripts and their invocations. You can store script-relevant data such as connection handles and things you want to reuse in other scripts or at a later time here. Scripts are responsible for locking the dictionary themselves!
 
@@ -331,7 +331,7 @@ Likewise, by default all remote repositories do not allow script execution, and 
 
 `Triggernometry.Context CurrentContext`: Instance of the trigger firing context in which the script was executed.
 
-### Methods
+### Methods (in TriggernometryHelpers)
 
 ```
 void PlayTTS(string text)
