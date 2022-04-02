@@ -1,6 +1,24 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.6.0
+
+Released 2nd April 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.0/Triggernometry_1_1_6_0.zip
+
+(collection of features and upgrades over several beta releases, may have missed something!)
+
+* updated to framework 4.6.2
+* new loop action
+* C# scripting feature powered up to be a lot more useful (more information in the documentation Wiki)
+* VB scripting feature removed
+* keypress action has a new mode for sending a combination of held keys (for ex. Shift + 1)
+* ability to launch external editor for script editing
+* _systemtime and _systemtimems are now UTC, just like _timestamp and _timestampms were
+* one time configuration fix for 1.1.6.0 configs, changing FFXIV party sort order from legacy to self-first
+* fixed target source selection on log message action, now network/act events can be generated properly
+* #56, math parser now accepts minus signs after a comma properly
+* #60, importing a new repo now respects the parent node state
+
 # 1.1.4.4
 
 Released 6th December 2021, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.4.4/Triggernometry_1_1_4_4.zip
