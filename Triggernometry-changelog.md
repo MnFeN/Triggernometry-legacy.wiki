@@ -1,6 +1,28 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.6.3
+
+Released 18th April 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.3/Triggernometry_1_1_6_3.zip
+
+(collection of features and upgrades over several beta releases, may have missed something!)
+
+* plugin listed on ACT plugin menu
+* plugin can update itself through ACT (also the default setting)
+* OBS action endpoint and authentication now configurable
+* template trigger can be specified that will be used when creating new triggers
+* option for refreshing a repository every n minutes
+* includes a repository action for updating repositories
+* mouse operation has a display for current coordinates
+* fixed behavior of startup vs manual repo updates
+* option for autosaving config every n minutes
+* update check button added to main menu
+* test input can be done with zone id as well (thanks Makar)
+* json operations now populate a special variable _responsecode with the HTTP status code (0 if not set, -1 on failure)
+* fixed exception on editing the condition on a loop action
+* two new string functions for converting UNIX timestamps to strings, asctime and localtime
+* convenience constructor for VariableList to populate the list
+
 # 1.1.6.0
 
 Released 2nd April 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.0/Triggernometry_1_1_6_0.zip
