@@ -321,7 +321,8 @@ role = Role of the actor ("Tank", "Healer", "DPS", "Crafter", "Gatherer", or bla
 * **Named callback** = Allows you to register your code as callbacks into Triggernometry, and then have callbacks executed as Triggernometry actions.
 * **Placeholder** = Just a placeholder to comment code and organize longer and more complicated triggers.
 * **Mouse operation** = Enables you to move the mouse pointer and send mouse clicks.
-* **Loop** = Just a placeholder to comment code and organize longer and more complicated triggers.
+* **Loop** = Allows you to perform loops of actions, checking a condition in between each iteration.
+* **Repository operation** = Performs repository updates.
 
 ## Scripting
 
