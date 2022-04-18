@@ -1,6 +1,6 @@
 This page includes some answers to commonly asked questions, examples on how to use Triggernometry, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some functions and properties may not be available at all on older versions.
 
-Current documentation version: v1.1.6.0
+Current documentation version: v1.1.6.3
 
 # Table of Contents
 
@@ -147,6 +147,10 @@ trimright(character code, character code, ...) = trims the given characters from
 format(type, format string) = formats the value to the .Net type and specified format string, for example: ${func:format(System.Double,"0.0"):1213131}
 compare(stringtocompare) = case sensitive string compare (-1 = string lower in alphabetical order, 0 = strings equal, 1 = string higher)
 compare(stringtocompare, ignorecase) = case (in)sensitive string compare (-1 = string lower in alphabetical order, 0 = strings equal, 1 = string higher)
+utctime = convert an UNIX timestamp into default date/time string format in UTC time
+utctime(format) = convert an UNIX timestamp into the given date/time string format in UTC time
+localtime = convert an UNIX timestamp into default date/time string format in your local time
+localtime(format) = convert an UNIX timestamp into the given date/time string format in your local time
 ```
 
 ## Markup reference
@@ -221,6 +225,7 @@ _screenheight = The height of the primary monitor in pixels
 _lastencounter = ACT DPS information from the last encounter in default miniparse format
 _activeencounter = ACT DPS information from the ongoing encounter in default miniparse format
 _env[varname] = Retrieves the value of the specified environment variable
+_responsecode = HTTP status code populated by the last JSON operation in the context of the trigger fire (n = status code, 0 if no operation executed, -1 on failure)
 ```
 
 In the context of auras, you will also have access to these variables to refer to the current parameters of the aura (valid within the context of that aura only):
