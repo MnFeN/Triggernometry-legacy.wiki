@@ -6,6 +6,10 @@ Triggernometry is a plugin for [Advanced Combat Tracker](https://advancedcombatt
 
 The easiest way to get started with Triggernometry is to hit the "Get Plugins" button in ACT, and select Triggernometry from the list. 
 
+![Picture of ACT Get Plugins button](https://i.imgur.com/HaQKP0t.jpg)
+
+![Picture of ACT plugin listing](https://i.imgur.com/QhJBkqQ.jpg)
+
 If you for some reason prefer to install the plugin manually, you can do so by downloading the latest release and adding it to ACT's plugin list yourself.
 
 ## Updating
