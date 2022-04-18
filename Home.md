@@ -2,9 +2,21 @@
 
 Triggernometry is a plugin for [Advanced Combat Tracker](https://advancedcombattracker.com/), intended to extend its built-in trigger system with a variety of different actions and configuration options. For example, variables and conditions are supported, whereas the original system can't maintain state information.
 
-## Latest version
+## Installing
 
-The latest version is currently **1.1.6.3**, and it's available at: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.3/Triggernometry_1_1_6_3.zip
+The easiest way to get started with Triggernometry is to hit the "Get Plugins" button in ACT, and select Triggernometry from the list. 
+
+If you for some reason prefer to install the plugin manually, you can do so by downloading the latest release and adding it to ACT's plugin list yourself.
+
+## Updating
+
+By default, ACT will check updates for Triggernometry and offer to install them for you. 
+
+Of course, you have the option to update the plugin manually as well, in which case you can just shut ACT down, replace the DLL file with one from the latest release, and start ACT again.
+
+## Versions
+
+The latest version is currently **1.1.6.3**, and a direct download is available at: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.3/Triggernometry_1_1_6_3.zip
 
 For version details and download links to older versions, head over to [[Triggernometry changelog]]. For known issues, and planned features/updates, head over to [[Triggernometry to-do]].
 
