@@ -1,6 +1,19 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.6.4
+
+Released 25th April 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.4/Triggernometry_1_1_6_4.zip
+
+(collection of features and upgrades over several beta releases, may have missed something!)
+
+* JSON operation can store response in scalar variable
+* scalar variables can now be queried with JsonPath into scalar or list variables
+* lists now support sorting numerically as well
+* trigger fire can send zone as either zone name or FFXIV zone id
+* window message and keypress actions can now target a specific process ID, and broadcast to all windows
+* window title in keypress and window message action is now a regular expression
+
 # 1.1.6.3
 
 Released 18th April 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.3/Triggernometry_1_1_6_3.zip
