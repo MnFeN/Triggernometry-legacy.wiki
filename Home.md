@@ -20,7 +20,7 @@ Of course, you have the option to update the plugin manually as well, in which c
 
 ## Versions
 
-The latest version is currently **1.1.6.3**, and a direct download is available at: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.3/Triggernometry_1_1_6_3.zip
+The latest version is currently **1.1.6.4**, and a direct download is available at: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.4/Triggernometry_1_1_6_4.zip
 
 For version details and download links to older versions, head over to [[Triggernometry changelog]]. For known issues, and planned features/updates, head over to [[Triggernometry to-do]].
 
