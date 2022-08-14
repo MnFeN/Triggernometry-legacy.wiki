@@ -97,7 +97,7 @@ radtodeg(x) = converts radians to degrees
 degtorad(x) = converts degrees to radians
 max(...) = the largest of the specified numbers
 min(...) = the smallest of the specified numbers
-random(x, y) = random integer between x and y (both inclusive)
+random(x, y) = random integer that is greater or equal to x, and less than y (x >= ... < y)
 sqrt(x) = square root of x
 root(x, y) = the yth root of x (root(25, 2) = square root of 25, root(125, 3) = cube root of 125)
 rem(x, y) = remainder of the division of x and y (IEEE standard remainder, not the same thing as modulus)
