@@ -1,6 +1,6 @@
 This page includes some answers to commonly asked questions, examples on how to use Triggernometry, and some tips and tricks for more advanced usage. Please note that this information is relevant to the latest plugin version only - some functions and properties may not be available at all on older versions.
 
-Current documentation version: v1.1.6.4
+Current documentation version: v1.1.6.6
 
 # Table of Contents
 
@@ -225,6 +225,7 @@ _screenheight = The height of the primary monitor in pixels
 _lastencounter = ACT DPS information from the last encounter in default miniparse format
 _activeencounter = ACT DPS information from the ongoing encounter in default miniparse format
 _env[varname] = Retrieves the value of the specified environment variable
+_const[varname] = Retrieves the value of a constant specified in Triggernometry configuration
 _responsecode = HTTP status code populated by the last JSON operation in the context of the trigger fire (n = status code, 0 if no operation executed, -1 on failure)
 ```
 
