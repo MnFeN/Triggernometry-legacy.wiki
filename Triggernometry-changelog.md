@@ -1,6 +1,23 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.6.6
+
+Released 20th August 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.6/Triggernometry_1_1_6_6.zip
+
+(collection of features and upgrades over several beta releases, may have missed something!)
+
+* added save as CVS button to variable view (thanks Makar8000)
+* zone id restrictions applied on startup properly (thanks Aireil)
+* updated Chinese translations (thanks DDoSolitary)
+* updated OBS websocket protocol from 4 to 5 plus other improvements to OBS code (thanks Makar8000)
+* allow scrolling in Job Lock checkboxlist even when disabled (thanks Makar8000)
+* fix Table Variable last row/column deletion (thanks Makar8000)
+* add null check for _TestInput when manually firing a trigger (thanks Makar8000)
+* add constants (${_const[TelestoPort]})
+* added loop iterator init and increment to loop action
+* fixed an UI problem causing some duplicated strings
+
 # 1.1.6.4
 
 Released 25th April 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.4/Triggernometry_1_1_6_4.zip
