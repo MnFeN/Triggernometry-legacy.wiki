@@ -75,6 +75,26 @@ major = 0.6180... (fibonacci ratio to next value)
 minor = 0.3819... (fibonacci ratio to second next value)
 ```
 
+## Triggernometry constants
+
+Triggernometry's own constants can be manipulated through the configuration editor, but the following constants are provided out of the box (default values included):
+
+```
+TelestoEndpoint = localhost
+TelestoPort = 51323
+OBSWebsocketEndpoint = localhost
+OBSWebsocketPort = 4455
+```
+
+Triggernometry version is also available as constants, and they are overwritten on every load regardless of what you change them to in the configuration. For example, version number 1.2.3.4 would be available as:
+
+```
+TriggernometryVersionMajor = 1
+TriggernometryVersionMinor = 2
+TriggernometryVersionBuild = 3
+TriggernometryVersionRevision = 4
+```
+
 ## Mathematical functions
 
 ```
