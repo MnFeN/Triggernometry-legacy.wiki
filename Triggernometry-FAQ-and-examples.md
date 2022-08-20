@@ -9,6 +9,7 @@ Current documentation version: v1.1.6.6
   * [Arithmetic operations](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#arithmetic-operations)
   * [Logical operators](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#logical-operators)
   * [Numeric constants](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#numeric-constants)
+  * [Triggernometry constants](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#triggernometry-constants)
   * [Mathematical functions](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#mathematical-functions)
   * [String functions](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#string-functions)
   * [Markup reference](https://github.com/paissaheavyindustries/Triggernometry/wiki/Triggernometry-FAQ-and-examples#markup-reference)
