@@ -1,6 +1,17 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.6.7
+
+Released 21th August 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.7/Triggernometry_1_1_6_7.zip
+
+(collection of features and upgrades over several beta releases, may have missed something!)
+
+* fixed constant initialization (thanks Makar8000)
+* default endpoint/password on OBS actions now use the OBS constants (thanks Makar8000)
+* added OBSWebsocketPassword constant (thanks Makar8000)
+* added _const to autocompletion
+
 # 1.1.6.6
 
 Released 20th August 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.6/Triggernometry_1_1_6_6.zip
