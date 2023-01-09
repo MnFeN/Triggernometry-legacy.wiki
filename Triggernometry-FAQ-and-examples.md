@@ -39,7 +39,7 @@ ${string:xxx} = will cause "xxx" to be evaluated as a numeric expression and the
 
 ```
 ^ = power
-% = modulo
+% = remainder (for modulo, see numeric function mod)
 : = division
 / = division
 * = multiplication
@@ -137,6 +137,7 @@ hex2double(x) = converts a base16 (hex) number to a double-precision floating po
 or(...) = returns 1 if any of the specified numbers is other than zero, 0 if not
 and(...) = returns 1 if all of the specified numbers are other than zero, 0 if not
 if(x,y,z) = returns y if x is non-zero, z if x is zero (for example, if (2>3,4,5) would return 5
+mod(x, y) = modulus of x divided by y
 ```
 
 ## String functions
