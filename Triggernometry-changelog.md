@@ -7,11 +7,11 @@ Released 17th January 2023, download: https://github.com/paissaheavyindustries/T
 
 Merged a bunch of PRs, thanks to Makar8000 and sandtechnology!
 
-#83 Fix Log Message event not sending ZoneName when "Process message as log line" is checked
-#85 Fix outdated exec script translation 
-#86 Add "true" modulo numeric function
-#88 Remove default OBS and textaura settings from export 
-#93 Add LiveSplit Action Type
+* #83 Fix Log Message event not sending ZoneName when "Process message as log line" is checked
+* #85 Fix outdated exec script translation 
+* #86 Add "true" modulo numeric function
+* #88 Remove default OBS and textaura settings from export 
+* #93 Add LiveSplit Action Type
 
 Additionally:
 
