@@ -1,6 +1,22 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.6.9
+
+Released 17th January 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.9/Triggernometry_1_1_6_9.zip
+
+Merged a bunch of PRs, thanks to Makar8000 and sandtechnology!
+
+#83 Fix Log Message event not sending ZoneName when "Process message as log line" is checked
+#85 Fix outdated exec script translation 
+#86 Add "true" modulo numeric function
+#88 Remove default OBS and textaura settings from export 
+#93 Add LiveSplit Action Type
+
+Additionally:
+
+* FFXIV network event source changed, all events and full event information is now available
+
 # 1.1.6.7
 
 Released 21th August 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.7/Triggernometry_1_1_6_7.zip
