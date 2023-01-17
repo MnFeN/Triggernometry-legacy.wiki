@@ -17,6 +17,8 @@ Additionally:
 
 * FFXIV network event source changed, all events and full event information is now available
 
+⚠️ Please be aware that this is a breaking change, if your network triggers end with a $, you will now get the full network event line including the hash!
+
 # 1.1.6.7
 
 Released 21th August 2022, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.7/Triggernometry_1_1_6_7.zip
