@@ -142,7 +142,7 @@ mod(x, y) = modulus of x divided by y
 
 ## String functions
 
-To use these functions, the calling convention is ${func:function name(any parameters):value}. If a function doesn't take value, it doesn't matter if you call it as toupper or toupper(). For example, if you wanted to change "hello" to uppercase, you could do "${func:uppercase:hello}".
+To use these functions, the calling convention is `${func:function name(any parameters):value}`. If a function doesn't take value, it doesn't matter if you call it as `toupper` or `toupper()`. For example, if you wanted to change "hello" to uppercase, you could do `${func:uppercase:hello}`.
 
 ```
 toupper = changes given value to uppercase
