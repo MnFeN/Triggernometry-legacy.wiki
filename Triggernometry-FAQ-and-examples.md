@@ -249,6 +249,7 @@ _activeencounter = ACT DPS information from the ongoing encounter in default min
 _env[varname] = Retrieves the value of the specified environment variable
 _const[varname] = Retrieves the value of a constant specified in Triggernometry configuration
 _responsecode = HTTP status code populated by the last JSON operation in the context of the trigger fire (n = status code, 0 if no operation executed, -1 on failure)
+_loopiterator = Number of iterations a loop has gone through, zero-based (= zero on first run)
 ```
 
 In the context of auras, you will also have access to these variables to refer to the current parameters of the aura (valid within the context of that aura only):
