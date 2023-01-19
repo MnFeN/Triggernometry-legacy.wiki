@@ -32,7 +32,7 @@ It's however possible to have parts of a string expression be evaluated as numer
 
 ```
 ${numeric:xxx} = will cause "xxx" to be evaluated as a numeric expression and then substituted
-${string:xxx} = will cause "xxx" to be evaluated as a numeric expression and then substituted
+${string:xxx} = will cause "xxx" to be evaluated as a string expression and then substituted
 ```
 
 ## Arithmetic operations
