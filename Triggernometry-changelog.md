@@ -1,6 +1,17 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
 
+# 1.1.7.0
+
+Released 20th January 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.7.0/Triggernometry_1_1_7_0.zip
+
+* able to copy/paste multiple actions now
+* keypress action has a feature for listening to keypress
+* keyboard pasting disabled on remote repositories
+* option to set async on/off by default for new actions
+* test input now remembers event destination and zone type over restarts
+* when a trigger is disabled, all auras spawned by it will be removed
+
 # 1.1.6.9
 
 Released 17th January 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.6.9/Triggernometry_1_1_6_9.zip
