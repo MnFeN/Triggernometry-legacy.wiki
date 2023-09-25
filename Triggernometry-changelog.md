@@ -2,11 +2,11 @@ Triggernometry version history and downloads are not available for versions prio
 
 # 1.1.7.4
 
+Released 25th September 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.7.4/Triggernometry_1_1_7_4.zip
+
 - PR #94, background color fix (thanks MnFeN!)
 - fixed an issue where loop actions were not checked for repository restrictions
 - added security setting for unsafe code execution (disabled by default)
-
-Released 25th September 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.7.4/Triggernometry_1_1_7_4.zip
 
 # 1.1.7.3
 
