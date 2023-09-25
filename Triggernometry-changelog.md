@@ -20,10 +20,6 @@ Released 25th April 2023, download: https://github.com/paissaheavyindustries/Tri
 - _loopiterator added to autocomplete
 - other minor loop and mutex handling improvements
 
-# 1.1.7.2
-
-(this was a beta which did not end up getting released)
-
 # 1.1.7.1
 
 Released 29th January 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.7.1/Triggernometry_1_1_7_1.zip
