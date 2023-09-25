@@ -1,5 +1,36 @@
 Triggernometry version history and downloads are not available for versions prior to 1.0.3.2.
 
+# 1.1.7.4
+
+- PR #94, background color fix (thanks MnFeN!)
+- fixed an issue where loop actions were not checked for repository restrictions
+- added security setting for unsafe code execution (disabled by default)
+
+Released 25th September 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.7.4/Triggernometry_1_1_7_4.zip
+
+# 1.1.7.3
+
+Released 25th April 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.7.3/Triggernometry_1_1_7_3.zip
+
+- Triggernometry now waits for ACT to finish initializing everything else before processing events
+- test input zone ID is now carried through as if we're really in the zone
+- Telesto default port moved away from the ephemeral range to 45678
+- loops now respect action enabled/disabled status
+- loop actions now respect timings and delays
+- _loopiterator added to autocomplete
+- other minor loop and mutex handling improvements
+
+# 1.1.7.2
+
+(this was a beta which did not end up getting released)
+
+# 1.1.7.1
+
+Released 29th January 2023, download: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.7.1/Triggernometry_1_1_7_1.zip
+
+- new endpoint feature to allow outside processes to send things to Triggernometry
+- new endpoint trigger type to enable triggers for the endpoint data
+- additional `¤{...}` syntax to specify expressions that are to be passed along instead of parsed (like `${...}` would be)
 
 # 1.1.7.0
 
