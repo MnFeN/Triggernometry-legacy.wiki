@@ -1,39 +1,33 @@
 ![](https://cdn.discordapp.com/attachments/374517624228544514/399216250057916436/unknown.png)
 
-Triggernometry is a plugin for [Advanced Combat Tracker](https://advancedcombattracker.com/), intended to extend its built-in trigger system with a variety of different actions and configuration options. For example, variables and conditions are supported, whereas the original system can't maintain state information.
+Triggernometry 是 [Advanced Combat Tracker](https://advancedcombattracker.com/) 的触发器插件，提供变量、条件、表达式等更高级的功能，包含更多类型的动作和更丰富的配置选项。
 
-## Installing
+## 安装与更新
 
-The easiest way to get started with Triggernometry is to hit the "Get Plugins" button in ACT, and select Triggernometry from the list. 
+由于此版本的插件使用者主要为中国大陆用户，故插件使用国内 123 网盘分发下载，并使用 123 网盘的直链自动更新。
 
-![Picture of ACT Get Plugins button](https://i.imgur.com/HaQKP0t.jpg)
+为方便刚接触 ACT 的用户，提供了简易安装程序，将其置于 ACT 安装目录并运行，即可向 ACT 自动添加插件。
 
-![Picture of ACT plugin listing](https://i.imgur.com/QhJBkqQ.jpg)
+此安装程序包含了 Triggernometry 插件本体、汉化文件、及很多触发器功能需要依赖的[鲶鱼精邮差](https://github.com/Natsukage/PostNamazu)插件。
 
-If you for some reason prefer to install the plugin manually, you can do so by downloading the latest release and adding it to ACT's plugin list yourself.
+· [一键安装器下载链接](https://www.123865.com/s/1xRXjv-340BH)
 
-## Updating
+如果你倾向于自己安装，可以使用：
 
-By default, ACT will check updates for Triggernometry and offer to install them for you. 
+· [插件本体下载链接](https://1824544011.v.123pan.cn/1824544011/Triggernometry_Release_CN/Triggernometry.dll) 
 
-Of course, you have the option to update the plugin manually as well, in which case you can just shut ACT down, replace the DLL file with one from the latest release, and start ACT again.
+· [汉化文件下载链接](https://1824544011.v.123pan.cn/1824544011/Triggernometry_Release_CN/zh-CN.triglations.xml)  
 
-## Versions
+默认设置下，插件会在每次启动 ACT 时自动检查并安装更新。
 
-The latest version is currently **1.1.7.4**, and a direct download is available at: https://github.com/paissaheavyindustries/Triggernometry/releases/download/v1.1.7.4/Triggernometry_1_1_7_4.zip
+## 故障排查
 
-For version details and download links to older versions, head over to [[Triggernometry changelog]]. For known issues, and planned features/updates, head over to [[Triggernometry to-do]].
+此版本的插件默认添加一系列远程仓库，其中包含自检工具箱。
 
-## Discord server
+成功使用一键安装器添加插件后，便可以使用此远程仓库解决使用过程中可能遇到的大部分问题。
 
-Triggernometry has a publicly available [https://discordapp.com/ Discord] server for announcements, suggestions, and questions related to the plugin. Feel free to join at: https://discord.gg/6f9MY55
+## 教程（面向开发）
 
-You'll find me (Locrian Mode#2318) in there as well, but please note that I won't be able to answer questions most of the time, especially regarding triggers made by others. It's best if you ask your questions in the #questions channel!
+此页面 [[Triggernometry FAQ and examples]] 为 1.1.7.4 旧版本触发器的教程，大多数内容均兼容，可供参考。
 
-## FAQ and examples
-
-To get answers to some commonly asked questions, and to get more information on how to use Triggernometry, you can find more information in the [[Triggernometry FAQ and examples]] section.
-
-## Troubleshooting
-
-Head over to [[Triggernometry troubleshooting]] to go through the most common scenarios regarding why things might not be working for you.
+会针对新版本更新的内容逐渐添加其他页面，如 [[文本表达式]]。
